@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Diagramas AFN y AFD</title>
+    <link rel="stylesheet" href="style.css"> <!-- Enlace al CSS -->
+</head>
+
+<body>
+    <div id="encabezado">Editor de Diagramas AFN y AFD
+
+        <img src="logo.png" alt="Logo Universidad" id="logo">
+        <span>Editor de Diagramas AFN y AFD</span>
+
+    </div>
+
+    <div id="contenido">
+        <canvas id="canvas"></canvas>
+    </div>
+
+    <div id="instrucciones">
+        <p><b>Controles:</b></p>
+        <ul>
+            <li><span class="key">A</span> → Agregar estado (clic)</li>
+            <li><span class="key">S</span> → Seleccionar / mover estados</li>
+            <li><span class="key">T</span> → Crear transición</li>
+            <li><span class="key">I</span> → Marcar estado inicial</li>
+            <li><span class="key">F</span> → Marcar estado aceptacion</li>
+            <li><span class="key">R</span> → Renombrar estado / transición</li>
+            <li><span class="key">C</span> → Cambiar símbolo transición</li>
+            <li><span class="key">Delete</span> → Borrar seleccionado</li>
+            <li><span class="key">Ctrl+Z</span> → Deshacer</li>
+            <li><span class="key">Ctrl+Y</span> → Rehacer</li>
+            <li><span class="key">E</span> → Exportar como PNG</li>
+            <li><span class="key">L</span> → Limpiar todo</li>
+        </ul>
+    </div>
+
+    <div id="acciones">
+        <button id="btnDescargarPNG">📥 Descargar Diagrama (PNG)</button>
+        <a href="manual_usuario_AFN_AFD.pdf" target="_blank">
+            <button id="btnManual">📖 Ver Manual de Usuario</button>
+        </a>
+    </div>
+
+
+    <script src="script.js"></script> <!-- Enlace al JS -->
+</body>
+
+</html>
